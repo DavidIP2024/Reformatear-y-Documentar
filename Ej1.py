@@ -1,3 +1,8 @@
 Lista = [['nome1','contrasinal1'], ['nome2','contrasinal2'],['nome3','contrasinal3']]
 
+def añadirUsuarioLista(lista):
+    usuario = input('Añadir usuario: ')
+    lista.append(usuario)
+    print('Usuario añadido con exito')
+
 
