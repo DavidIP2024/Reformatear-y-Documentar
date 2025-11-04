@@ -6,3 +6,7 @@ def añadirUsuarioLista(lista):
     print('Usuario añadido con exito')
 
 
+def añadirContraseñaLista(lista):
+    contraseña = input('Añadir contraseña: ')
+    lista.append(contraseña)
+    print('Contraseña añadida con exito')
