@@ -17,3 +17,10 @@ def comprobarUsuarioLista(lista):
         print('El usuario ya existe: ')
     else:
         print('El usuario no existe')
+
+def comprobarContraseñaLista(lista):
+    contraseñaUsuario = input('Introduce la contraseña del usuario: ')
+    if contraseñaUsuario in lista:
+        print('La contraseña es correcta')
+    else:
+        print('la contraseña es incorrecta')
