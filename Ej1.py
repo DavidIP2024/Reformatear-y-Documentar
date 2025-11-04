@@ -24,3 +24,15 @@ def comprobarContraseñaLista(lista):
         print('La contraseña es correcta')
     else:
         print('la contraseña es incorrecta')
+
+
+def menu():
+    while True:
+        print(''' Opciones: [1] Añadir un usuario a la lista [2] Añadir una contraseña a la lista [3] Comprobar si el usuario esta en la lista [4] Comprobar si la contraseña es correcta''')
+        opcion = int(input('Elija una opcion: '))
+        if opcion == 1: añadirUsuarioLista(Lista)
+        elif opcion == 2: añadirContraseñaLista(Lista)
+        elif opcion == 3: comprobarUsuarioLista(Lista)
+        elif opcion == 4: comprobarContraseñaLista(Lista)
+        break
+menu()
