@@ -10,3 +10,10 @@ def añadirContraseñaLista(lista):
     contraseña = input('Añadir contraseña: ')
     lista.append(contraseña)
     print('Contraseña añadida con exito')
+
+def comprobarUsuarioLista(lista):
+    nombreUsuario = input('Introduce el nombre del usuario: ')
+    if nombreUsuario in lista:
+        print('El usuario ya existe: ')
+    else:
+        print('El usuario no existe')
